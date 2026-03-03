@@ -1,0 +1,4 @@
+doc_id,insurer,product_name,doc_type,effective_date,source_url,downloaded_at,sha256,status
+bupa_gold_brochure_v1,bupa,Gold Hospital,cover_summary,2026-03-01,https://www.bupa.com.au/-/media/Dotcom/Files/pdfs/10248-Bupa-Hospital-Covers-at-a-Glance-Brochure.pdf,2026-03-03,A14E98862C,active
+bupa_retail_info_guide_v1,bupa,Gold Hospital,info_guide,2026-03-01,https://www.bupa.com.au/-/media/dotcom/files/pdfs/11880-retail-important-information-guide.pdf,2026-03-03,54106E1B40,active
+
