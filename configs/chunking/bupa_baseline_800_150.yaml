@@ -1,0 +1,14 @@
+chunk_size: 800
+overlap: 150
+mode: within_page
+min_chunk_chars: 200
+strip_whitespace: true
+
+jobs:
+  - doc_id: bupa_gold_brochure_v1
+    input_pages_jsonl: data/processed/pages_bupa_gold_brochure_v1.jsonl
+    output_chunks_jsonl: data/processed/chunks_bupa_gold_brochure_v1.jsonl
+
+  - doc_id: bupa_retail_info_guide_v1
+    input_pages_jsonl: data/processed/pages_bupa_retail_info_guide_v1.jsonl
+    output_chunks_jsonl: data/processed/chunks_bupa_retail_info_guide_v1.jsonl
