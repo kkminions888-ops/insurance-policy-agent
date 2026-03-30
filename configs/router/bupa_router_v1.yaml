@@ -1,0 +1,20 @@
+routes:
+  fees:
+    keywords: ["excess", "co-payment", "copayment", "premium", "cost", "pay", "charge", "fee"]
+    index_set: "both"
+    anchor: ""
+  exclusion:
+    keywords: ["exclude", "exclusion", "no benefits apply", "not covered"]
+    index_set: "both"
+    anchor_from_query: true
+  coverage:
+    keywords: ["covered", "cover", "included", "benefit", "service"]
+    index_set: "gold"
+    anchor_from_query: true
+  definition:
+    keywords: ["what is", "definition", "meaning", "explain"]
+    index_set: "retail"
+    anchor: ""
+default:
+  index_set: "both"
+  anchor: ""
